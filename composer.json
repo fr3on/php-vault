@@ -1,0 +1,38 @@
+{
+    "name": "fr3on/php-vault",
+    "description": "PHP 8.4+ envelope encryption library for structured data protection",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ahmed Mardi",
+            "role": "Developer"
+        }
+    ],
+    "keywords": ["encryption", "envelope-encryption", "vault", "security", "sodium", "php84"],
+    "require": {
+        "php": ">=8.4",
+        "ext-sodium": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "phpstan/phpstan": "^2.1",
+        "phpbench/phpbench": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fr3on\\Vault\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Fr3on\\Vault\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
