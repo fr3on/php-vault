@@ -1,5 +1,8 @@
 # php-vault
 
+[![CI](https://github.com/fr3on/php-vault/actions/workflows/ci.yml/badge.svg)](https://github.com/fr3on/php-vault/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/fr3on/php-vault)](https://github.com/fr3on/php-vault/blob/main/LICENSE)
+
 A modern, high-security PHP 8.4+ envelope encryption library using Libsodium.
 
 `php-vault` implements the **envelope encryption** pattern: every record is encrypted with a unique Data Encryption Key (DEK), which is then protected by a Master Key (KEK). This ensures that even if one record is compromised, the rest remain secure, and master keys can be rotated without re-encrypting entire datasets.
